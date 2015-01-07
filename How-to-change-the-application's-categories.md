@@ -19,3 +19,11 @@ The homepage uses this list to generate a list of buttons, this is marked up in 
   </li>
 <% end %> 
 ```
+
+This will generate markup a bit like this: 
+
+```html
+<li class="col-md-6 col-sm-6">
+  <a class="button clubs" href="/services?category%5B%5D=Clubs">Clubs</a>
+</li>
+```
