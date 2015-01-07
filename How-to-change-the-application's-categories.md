@@ -20,7 +20,7 @@ The homepage uses this list to generate a list of buttons, this is marked up in 
 <% end %> 
 ```
 
-This will generate a list item and link to the search page with the category parameter. The link's class attribute will be set to a parametrized version (downcased and spaces stripped) of the category name. The resulting `.button.category-name` class is then used to style the button more specifically, possibly adding an icon to the button. 
+This will generate a list item and link to the search page with the category parameter. The link's class attribute will be set to a parametrized version (downcased and spaces stripped) of the category name. The resulting `.button.category-name` class is then used to style the button more specifically, possibly adding an icon to the button. Note the above embedded ruby could easily be replaced with bespoke markup, just so long as the path with the category parameter follows the same pattern.
 
 The generated markup looks a bit like this:
 
