@@ -20,10 +20,14 @@ The homepage uses this list to generate a list of buttons, this is marked up in 
 <% end %> 
 ```
 
-This will generate markup like this, but for each category listed: 
+This will generate a list item and link to the search page with the category parameter. The link's class attribute will be set to a parametrized version (downcased and spaces stripped) of the category name. The resulting `.button.category-name` class is then used to style the button more specifically, possibly adding an icon to the button. 
+
+The generated markup looks a bit like this:
 
 ```html
 <li class="col-md-6 col-sm-6">
   <a class="button prenatal-babies" href="/services?category%5B%5D=Prenatal+%26+Babies">Prenatal &amp; Babies</a>
 </li>
 ```
+
+In this case the link has a `.prenatal-babies` css class set in the [clacksStyles stylesheet](https://github.com/digitalWestie/clacks-ohana-search/blob/master/app/assets/stylesheets/clacksStyles.scss.erb).
