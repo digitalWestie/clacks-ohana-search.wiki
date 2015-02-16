@@ -7,8 +7,9 @@ This guide covers environment set-up, installing, and deploying Clacks Ohana Sea
 Before you can run Clacks Ohana Search, you'll need to have the following software packages installed on your computer: Git, RVM, Ruby 2.1+, and [Postgres][postgres]. If you're on a Linux machine, you'll also need [Node.js][node] and libpq-dev.
 
 [ruby]: https://github.com/codeforamerica/howto/blob/master/Ruby.md
-[postgres]: https://github.com/codeforamerica/howto/blob/master/PostgreSQL.md
 [node]: https://github.com/codeforamerica/howto/blob/master/Node.js.md
+
+For installing postgresql I recommend following [this](http://www.unixmen.com/postgresql-9-4-released-install-centos-7/) (for installing) and then this [guide](http://www.cyberciti.biz/faq/psql-fatal-ident-authentication-failed-for-user/) (for configuring authentication).
 
 **Useful commands**
 
