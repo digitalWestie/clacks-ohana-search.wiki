@@ -10,6 +10,10 @@ Before you can run Clacks Ohana Search, you'll need to have the following softwa
 [postgres]: https://github.com/codeforamerica/howto/blob/master/PostgreSQL.md
 [node]: https://github.com/codeforamerica/howto/blob/master/Node.js.md
 
+**Useful commands**
+
+To restart postgres: `service restart postgres-9.4` (replace 9.4 with whatever version of pg you have).
+
 ### Installing [RVM and Ruby][ruby]
 
 Visit http://rvm.io and download gpg then curl latest rvm (don't download rails with it).
