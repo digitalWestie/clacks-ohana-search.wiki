@@ -100,6 +100,8 @@ To create database run `rake db:create RAILS_ENV=production` from the applicatio
 
 To add the database tables run `rake db:migrate RAILS_ENV=production`. Running `rake db:migrate` or `rake db:create` on its own will by default create and migrate the database for the development environment. 
 
+If you are having trouble with authentication on the above steps you may wish to take a look at this [guide](http://www.cyberciti.biz/faq/psql-fatal-ident-authentication-failed-for-user/) (for configuring authentication).
+
 **Make assets available in production** 
 
 In a production environment Rails apps use the [Asset Pipeline](http://guides.rubyonrails.org/asset_pipeline.html) to compress and fingerprint image, JavaScript, and CSS assets. Therefore these assets need to be compiled before they are available to the application. 
