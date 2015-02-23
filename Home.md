@@ -7,3 +7,7 @@ For basic install instructions, refer to the [Readme](https://github.com/digital
 ### How to alter categories
 
 [This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/How-to-change-the-application%27s-categories) gives an overview of how to alter the categories of services made available in the application.
+
+## How to alter styles
+
+[This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/Altering-JS-and-Stylesheets-in-Clacks-Ohana-Search) gives an introduction to the way rails handles assets and outlines how to make changes to stylesheets and javascript files.
