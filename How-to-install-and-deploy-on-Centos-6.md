@@ -137,6 +137,6 @@ Make sure the application's directories are readable by Apache:
 `chown -R apache:apache clacks-ohana-search`
 
 Once this is done restart the server and you should be able to visit the application from your browser. 
-If there any issues you can check the logs, typically located in: `/var/log/httpd`.
+If there any issues you can check the logs, typically located in: `/var/log/httpd/error_log`.
 
 To restart the application itself: `touch tmp/restart.txt`
