@@ -1,0 +1,5 @@
+The theme stylesheets are found in the app/assets/stylesheets directory. At present there are two themes available for clacks-ohana-search. One is the theme for 'clackskids' (found in `clacksKidsStyles.scss.erb`) and the other is a generic branding that would be suitable for displaying any kind of service (found in `clacksStyles.scss.erb`).
+
+The application will use whichever stylesheet is defined by the `THEME` variable in the application's configuration (found in `config/application.yml`). You can see an example in `config/application.example.yml`. Notice that you don't need to specify a file extension. If no stylesheet is defined by `THEME` then it will be set to `clacksStyles`. 
+
+Once you've switched themes you may also want to consider which categories are relevant to the theme. The categories dictate which search buttons and filtering options are available. [This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/How-to-change-the-application%27s-categories) gives an overview of how to alter the categories of services made available in the application.
