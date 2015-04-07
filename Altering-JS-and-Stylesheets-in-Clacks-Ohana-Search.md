@@ -6,6 +6,19 @@ In order for this additional functionality to work, the assets have to be pre-co
 
 In both the javascript and stylesheets folders you'll notice some files have the `.erb` extension in addition to `.scss` or `.js`. This means that they can have embedded ruby in them, allowing us to output variables. In this case the embedded ruby is being used to define the location of image assets and/or output variables from the configuration files. 
 
+### Image locations
+
+Since rails fingerprints images, the name of the file will change. Consequently you will need to use rails' asset path helper to point your stylesheets to image files. 
+
+For example, the below refers to the background image found in `clacks-ohana-search/app/assets/images/ck-background-mobile.png` -
+
+```
+body {
+  background: url('<%= asset_path('ck-background-mobile.png') %>') top center #77a441 no-repeat;
+...
+```
+
+
 ## Workflow of altering styles
 
 1. Find the appropriate style and delete/alter it
