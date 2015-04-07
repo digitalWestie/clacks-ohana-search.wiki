@@ -10,7 +10,7 @@ For basic install instructions, refer to the [Readme](https://github.com/digital
 
 ## Switching between themes
 
-[This guide]() gives an overview of how to switch between the overall theme of the application.
+[This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/Switching-between-themes) gives an overview of how to switch between the overall theme of the application.
 
 ## How to alter styles
 
