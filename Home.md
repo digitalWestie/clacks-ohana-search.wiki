@@ -15,3 +15,7 @@ For basic install instructions, refer to the [Readme](https://github.com/digital
 ## How to alter styles
 
 [This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/Altering-JS-and-Stylesheets-in-Clacks-Ohana-Search) gives an introduction to the way rails handles assets and outlines how to make changes to stylesheets and javascript files.
+
+## Raising and responding to issues
+
+Any user may raise an issue on a service, notifying admins and other users that the information given is out of date or inaccurate. [This guide](https://github.com/digitalWestie/clacks-ohana-search/wiki/Raising-and-responding-to-issues) explains how this is done and how admins can respond. 
